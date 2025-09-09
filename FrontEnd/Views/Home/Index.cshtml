@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+<link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+
+<main>
+    <section id="Criar Tarefa">
+        <div id="main" class="container m-2 w-25 border rounded">
+            <label>Adicione suas Tarefas aqui</label> <br />
+            <input id="titulo-tarefa" class="form-control-sm" placeholder="Titulo da tarefa..." type="text" name="name" value="" />
+            <button class="w-25 btn btn-primary" id="adicionar-tarefa">X</button>
+            <div id="show-tarefas"></div>
+        </div>
+    </section>
+</main>
+
+
+<script src="~/js/Index.js" asp-append-version="true"></script>
